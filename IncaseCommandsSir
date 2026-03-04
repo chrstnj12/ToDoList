@@ -1,0 +1,13 @@
+In case commands (Sir)
+
+Prerequisites:
+- .NET SDK (with MAUI support)
+- MAUI workload installed
+
+From repository root, run:
+1) dotnet workload restore
+2) dotnet build ToDoMaui_Listview/ToDoMaui_Listview.csproj -f net10.0-windows10.0.19041.0
+3) dotnet run --project ToDoMaui_Listview/ToDoMaui_Listview.csproj -f net10.0-windows10.0.19041.0
+
+Note:
+- Do not use local absolute paths like C:\Users\...\ToDoMaui_Listview.exe because those only work on one computer.

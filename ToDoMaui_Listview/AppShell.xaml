@@ -4,11 +4,23 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:ToDoMaui_Listview"
-    Title="ToDoMaui_Listview">
+    Shell.FlyoutBehavior="Disabled">
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+    <TabBar>
+        <ShellContent
+            Title="ToDo"
+            Icon="todo_icon.png"
+            ContentTemplate="{DataTemplate local:TodoPage}" />
+
+        <ShellContent
+            Title="Completed"
+            Icon="completed_icon.png"
+            ContentTemplate="{DataTemplate local:CompletedPage}" />
+
+        <ShellContent
+            Title="Profile"
+            Icon="profile_icon.png"
+            ContentTemplate="{DataTemplate local:ProfilePage}" />
+    </TabBar>
 
 </Shell>

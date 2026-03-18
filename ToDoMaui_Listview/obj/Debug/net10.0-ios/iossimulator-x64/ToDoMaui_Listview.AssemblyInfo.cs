@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ToDoMaui_Listview")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+5760eb8b890c67f387f4d818ace7c6b471814731")]
 [assembly: System.Reflection.AssemblyProductAttribute("ToDoMaui_Listview")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ToDoMaui_Listview")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

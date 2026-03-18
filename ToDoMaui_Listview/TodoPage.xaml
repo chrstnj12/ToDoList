@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ToDoMaui_Listview.TodoPage"
+             Title="ToDo"
+             BackgroundColor="#F4F3FF">
+
+    <Grid RowDefinitions="*, Auto">
+
+        <ListView x:Name="TodoListView"
+                  Grid.Row="0"
+                  Margin="16,16,16,0"
+                  ItemSelected="OnItemSelected"
+                  SeparatorVisibility="None"
+                  BackgroundColor="Transparent">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <Frame Margin="0,5" Padding="14,10"
+                               BackgroundColor="White"
+                               CornerRadius="14"
+                               BorderColor="#ede9fe"
+                               HasShadow="True">
+                            <Grid ColumnDefinitions="*, Auto, Auto">
+                                <Label Grid.Column="0"
+                                       Text="{Binding item_name}"
+                                       VerticalOptions="Center"
+                                       FontSize="15"
+                                       TextColor="#1a1a2e"/>
+                                <Button Grid.Column="1"
+                                        Text="🗑"
+                                        BackgroundColor="Transparent"
+                                        TextColor="#6B7280"
+                                        FontSize="16"
+                                        Padding="4"
+                                        CommandParameter="{Binding .}"
+                                        Clicked="OnDeleteClicked"/>
+                                <Button Grid.Column="2"
+                                        Text="✔"
+                                        BackgroundColor="Transparent"
+                                        TextColor="#4CAF7D"
+                                        FontSize="16"
+                                        Padding="4"
+                                        CommandParameter="{Binding .}"
+                                        Clicked="OnCompleteClicked"/>
+                            </Grid>
+                        </Frame>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+
+        <Button Grid.Row="1"
+                Text="+"
+                BackgroundColor="#6C63FF"
+                TextColor="White"
+                FontSize="28"
+                CornerRadius="16"
+                WidthRequest="56"
+                HeightRequest="56"
+                HorizontalOptions="End"
+                Margin="0,8,24,16"
+                Clicked="OnAddClicked"/>
+
+    </Grid>
+</ContentPage>
